@@ -1,0 +1,82 @@
+#!/usr/bin/env bash
+# Install Mochary Method AI agent skills into your local agent skill directories.
+#
+# Usage:
+#   ./bin/install                      # install all 15 skills to ~/.agents/skills (+ link ~/.claude/skills if missing)
+#   ./bin/install --core               # install only the 6 V1 Core skills
+#   ./bin/install --target openclaw    # install to ~/.openclaw/skills (also supports: agents, claude, hermes, cursor)
+#   ./bin/install --list               # list available skills
+set -euo pipefail
+
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+MODE="all"
+TARGET="agents"
+
+CORE_SKILLS=(
+  meeting-waste-audit
+  energy-audit
+  what-would-matt-do
+  issue-proposed-solution
+  goal-to-actions
+  ceo-weekly-cadence
+)
+
+usage() {
+  sed -n '2,9p' "$0" | sed 's/^# \{0,1\}//'
+}
+
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --core) MODE="core"; shift ;;
+    --all) MODE="all"; shift ;;
+    --target) TARGET="${2:-}"; shift 2 ;;
+    --list)
+      for d in "$REPO"/skills/*/; do
+        name="$(basename "$d")"
+        desc="$(awk '/^description:/ {sub(/^description: */, ""); print; exit}' "$d/SKILL.md")"
+        printf "%-28s %s\n" "$name" "$desc"
+      done
+      exit 0
+      ;;
+    -h|--help) usage; exit 0 ;;
+    *) echo "Unknown option: $1" >&2; usage >&2; exit 1 ;;
+  esac
+done
+
+case "$TARGET" in
+  agents)   DEST="$HOME/.agents/skills" ;;
+  claude)   DEST="$HOME/.claude/skills" ;;
+  openclaw) DEST="$HOME/.openclaw/skills" ;;
+  hermes)   DEST="$HOME/.hermes/skills" ;;
+  cursor)   DEST="$HOME/.cursor/skills" ;;
+  *) echo "Unknown target: $TARGET (expected: agents, claude, openclaw, hermes, cursor)" >&2; exit 1 ;;
+esac
+
+mkdir -p "$DEST"
+
+is_selected() {
+  local name="$1"
+  if [[ "$MODE" == "all" ]]; then return 0; fi
+  for c in "${CORE_SKILLS[@]}"; do
+    [[ "$c" == "$name" ]] && return 0
+  done
+  return 1
+}
+
+count=0
+for d in "$REPO"/skills/*/; do
+  name="$(basename "$d")"
+  [[ -f "$d/SKILL.md" ]] || continue
+  if is_selected "$name"; then
+    ln -sfn "${d%/}" "$DEST/$name"
+    count=$((count + 1))
+  fi
+done
+
+echo "Linked $count Mochary Method skills ($MODE) into $DEST"
+
+if [[ "$TARGET" == "agents" && ! -e "$HOME/.claude/skills" ]]; then
+  mkdir -p "$HOME/.claude"
+  ln -s "$DEST" "$HOME/.claude/skills"
+  echo "Linked ~/.claude/skills -> $DEST"
+fi

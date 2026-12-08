@@ -1,0 +1,37 @@
+---
+name: meeting-prep-async
+description: Run the Mochary Method async pre-write and pre-read loop before a leadership team meeting or 1:1—collecting action accountability, goal updates, and IPS issues to build a discussion-only agenda. Use before a recurring meeting when prepping updates, doing pre-reads, or generating an agenda.
+---
+
+# Async Meeting Prep (Pre-Write & Pre-Read)
+
+Eliminate live status updates by running Matt Mochary's asynchronous pre-write and pre-read cycle before a 1:1 or team meeting.
+
+Read [references/async-meeting-loop.md](references/async-meeting-loop.md) before starting.
+
+## Workflow
+
+1. **Determine the mode and load context**
+   - Identify whether the user is doing a **Pre-Write** (submitting their own updates before the meeting), a **Pre-Read** (synthesizing everyone's updates before joining), or **Both / Building the Agenda**.
+   - **If Defacto MCP is connected:** Resolve `workspace_id` (`list_workspaces`), then call `get_meeting_prep` (for pre-write) and/or `get_meeting_preread` (for pre-read), plus `get_item_detail` / `list_item_comments` on any `off_track` goal or open decision.
+   - **If running standalone:** Ask for their prior meeting doc, open actions, goals, and any teammates' written updates.
+
+2. **Pre-Write branch (3 Mochary pillars)**
+   Walk the user quickly through:
+   - **Accountability**: Past actions (YES/NO → WHY + HABIT for misses) + top 1–3 future input actions toward goals.
+   - **Goals & Coaching**: Goal status (`on_track`, `at_risk`, `off_track`) + **The Good** (wins/celebrations) + **The Not Good** formatted as crisp **IPS** (Issue / What I did to help create it / Proposed Solution).
+   - **Transparency (especially for 1:1s)**: Feedback for the manager/peer (*"the most useful candid thought I'm hesitant to share"*).
+
+3. **Pre-Read & Discussion-Only Agenda branch**
+   Synthesize all inputs into a tight executive briefing:
+   - **Attention First**: `off_track` and `at_risk` goals + blockers.
+   - **Open Decisions (IPS)**: Ranked by urgency, naming the Decision-Maker and existing async comments (`+1` vs. counter-proposals).
+   - **Suggested Pre-Comments & Questions**: 2–4 crisp written comments the user can post *before* the meeting so routine clarifying questions never burn live time.
+   - **Time-Boxed Live Agenda**: Only items requiring real synchronous debate or decision, with a written **Desired Outcome** and **Meeting Owner**.
+
+4. **Confirm before writing back**
+   - If Defacto MCP is connected and write tools are enabled, summarize all proposed updates and only call `submit_prewrite`, `complete_preread`, or `add_item_comment` after explicit user confirmation.
+
+## Completion Criteria
+
+All status updates are moved out of the live agenda into async summaries, every discussion item has a clear decision/outcome and time-box, and no workspace writes occur without explicit confirmation.

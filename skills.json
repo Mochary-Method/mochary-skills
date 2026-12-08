@@ -1,0 +1,206 @@
+{
+  "name": "mochary-skills",
+  "version": "0.1.0",
+  "repository": "https://github.com/Mochary-Method/mochary-skills",
+  "curriculum_mcp": "https://mcp.dfcto.com/mcp",
+  "defacto_mcp": "https://app.dfcto.com/mcp",
+  "agents": ["Claude Code", "Claude Desktop", "OpenClaw", "Hermes", "Cursor", "Codex"],
+  "skills": [
+    {
+      "slug": "meeting-waste-audit",
+      "title": "Meeting Waste Audit",
+      "category": "Audits & Diagnostics",
+      "tier": "core",
+      "tagline": "Grade any meeting transcript for talk-time balance, status-update waste, decision velocity, and missing DRIs.",
+      "description": "Audit meeting transcripts or notes against the Mochary Method for talk-time balance, status-update waste, decision velocity, and missing DRIs. Use when the user shares a transcript or notes, says meetings feel long or unfocused, or wants to optimize an exec or team meeting.",
+      "example_prompt": "Audit this Granola transcript from Monday's Exec Staff meeting with meeting-waste-audit and draft next week's discussion-only agenda.",
+      "canonical_docs": [
+        {"title": "Meetings: How to make them effective and efficient", "url": "https://docs.google.com/document/d/1m4tP-ZtTg2OkHgu8dih4qzNSXtp9zrwS5o_Blrs6_Sk"},
+        {"title": "DRIs: Directly-Responsible Individuals", "url": "https://docs.google.com/document/d/1I4jBy1XryEdknFoDCMUY93PEn0rR-oOOx6yiLSiaa38"}
+      ]
+    },
+    {
+      "slug": "energy-audit",
+      "title": "Energy Audit",
+      "category": "Audits & Diagnostics",
+      "tier": "core",
+      "tagline": "Binary green/red audit of your past two weeks to hit 75–80% Zone of Genius work.",
+      "description": "Run Matt Mochary's binary green/red Energy Audit on the past two weeks of a calendar or task list to hit 75-80% Zone of Genius work. Use when a founder feels burned out, stretched thin, stuck in the weeds, or asks for an energy audit.",
+      "example_prompt": "Run an energy-audit on my last two weeks of calendar events and give me an Outsource / Eliminate / Make-Exquisite plan.",
+      "canonical_docs": [
+        {"title": "Energy Audit", "url": "https://docs.google.com/document/d/1HmaRdtk8R5GQtMj72Y6XhHTru5SQAiiqDfDP3qy73k4"},
+        {"title": "Zone of Genius", "url": "https://docs.google.com/document/d/11UVWJox31Ani8Cq6Ymhm6DiVUiv5vPkOQd8ZdGpYmbs"}
+      ]
+    },
+    {
+      "slug": "what-would-matt-do",
+      "title": "What Would Matt Do?",
+      "category": "Audits & Diagnostics",
+      "tier": "core",
+      "tagline": "Tactical CEO coaching grounded strictly in Matt Mochary's living curriculum with source citations.",
+      "description": "Advise on a leadership, startup, people, or operations dilemma grounded strictly in Matt Mochary's living curriculum with source citations. Use when the user asks \"what would Matt do?\", asks how the Mochary Method handles a problem, or wants CEO coaching on a situation.",
+      "example_prompt": "What would Matt do? My Head of Sales keeps complaining to me privately about Marketing's lead quality.",
+      "canonical_docs": [
+        {"title": "Mochary Method Curriculum (A–Z)", "url": "https://github.com/Mochary-Method/curriculum"}
+      ]
+    },
+    {
+      "slug": "calendar-time-audit",
+      "title": "Calendar & Time Audit",
+      "category": "Audits & Diagnostics",
+      "tier": "extended",
+      "tagline": "Expose your Perceived vs. Actual vs. Target time gap and batch meetings to protect maker days.",
+      "description": "Audit a founder's Perceived vs. Target vs. Actual calendar time and restructure recurring meetings into Mochary Calendar Cadence (batched meeting days + protected maker days). Use when the user asks to audit their calendar, reclaim focus time, or protect time for their Top Goal.",
+      "example_prompt": "Run a calendar-time-audit on my past 3 weeks and redesign my week with batched exec meeting days and 3 maker days.",
+      "canonical_docs": [
+        {"title": "Time Audit", "url": "https://docs.google.com/document/d/1hCxvdAi8aMtJ95are02AZO2fjvkNe0rDGzNhhmbUSqQ"},
+        {"title": "Calendar Cadence", "url": "https://docs.google.com/document/d/1vyxqhBB6GCCycPNvlaUyq1UcOLeCi7_nUdDIhHj1HQc"}
+      ]
+    },
+    {
+      "slug": "issue-proposed-solution",
+      "title": "Issue / Proposed Solution (IPS)",
+      "category": "Weekly Execution & Decisions",
+      "tier": "core",
+      "tagline": "Convert any messy blocker or Slack rant into a crisp IPS with self-ownership, Decision-Maker, and actions.",
+      "description": "Turn a messy problem, Slack rant, tension, or debate into a crisp Mochary Method Issue / Proposed Solution (IPS) with ownership, named Decision-Maker, and due-dated actions. Use when raising a problem, preparing a decision for a meeting, or untangling a debate.",
+      "example_prompt": "Turn this messy Slack thread about enterprise pricing into a clean Mochary Method IPS for Thursday's exec meeting.",
+      "canonical_docs": [
+        {"title": "Issue / Proposed Solution template (group)", "url": "https://docs.google.com/document/d/1jOoTu44L22LG-_DfnTNdscBg2EJ_dSZgTujc5utK4yc"},
+        {"title": "Issue Identification", "url": "https://docs.google.com/document/d/1yfnZqztmnHatFavMqMJ40_tAN7YUcfnQgo4HrcU7SBQ"}
+      ]
+    },
+    {
+      "slug": "goal-to-actions",
+      "title": "Goal to Actions",
+      "category": "Weekly Execution & Decisions",
+      "tier": "core",
+      "tagline": "Sharpen a binary Top Goal, write a candid update, and break it into controllable input actions + First 2 Minutes.",
+      "description": "Sharpen a fuzzy objective into a binary, outcome-based Mochary Top Goal, capture a candid goal update, and break it into controllable input actions plus a \"first 2 minutes\" starter step. Use when setting a goal, reviewing an at-risk goal, or turning a goal into actions.",
+      "example_prompt": "Use goal-to-actions to sharpen my Q3 enterprise revenue goal and map out this week's controllable input actions and first 2 minutes.",
+      "canonical_docs": [
+        {"title": "Goals: how to create and review", "url": "https://docs.google.com/document/d/1S5ak38pEg7fZE5H2INOzUHHZJTW9QAB8aobQJW5Uyek"},
+        {"title": "Top Goal (CEO)", "url": "https://docs.google.com/document/d/1rWlx4P0Kpp4E8nFajcwDa4or_1EINv_ITTM-Ruo5XvQ"},
+        {"title": "First 2 minutes of actions", "url": "https://docs.google.com/document/d/1Cru5o_o9ZgQPRD3XI41fcFLO0ToQyhP17fv7MUW_UG4"}
+      ]
+    },
+    {
+      "slug": "magic-questions",
+      "title": "Magic Questions",
+      "category": "Weekly Execution & Decisions",
+      "tier": "extended",
+      "tagline": "Run Matt's exact 7-question 1–5 pulse check to uncover hidden blockers and next-level actions.",
+      "description": "Run Matt Mochary's 1-to-5 Magic Questions sequence for a 1:1 with a direct report, peer check-in, or founder self-reflection to surface hidden blockers and next-level actions. Use when preparing for a 1:1, running a quarterly check-in, or asking for coaching questions.",
+      "example_prompt": "Walk me through Matt's magic-questions interactively right now and help me unpack my lowest score.",
+      "canonical_docs": [
+        {"title": "Magic Questions", "url": "https://docs.google.com/document/d/1SLHeBWEXHk9SEvUKUU1hMsxl-U-IRaeZqA-wpx02lb4"}
+      ]
+    },
+    {
+      "slug": "agreement-review",
+      "title": "Agreement Review",
+      "category": "Weekly Execution & Decisions",
+      "tier": "extended",
+      "tagline": "Eliminate zombie tasks with YES/NO → WHY → HABIT Impeccable Agreements triage.",
+      "description": "Audit open or overdue commitments using Matt Mochary's Impeccable Agreements review (Done, Still Wanted with WHY and HABIT, or Renegotiated/Dropped) to eliminate zombie tasks. Use when reviewing overdue actions, clearing a stale task list, or running a weekly accountability check-in.",
+      "example_prompt": "Run agreement-review on my overdue Defacto actions so we clear every zombie commitment before Friday.",
+      "canonical_docs": [
+        {"title": "Actions: how to review", "url": "https://docs.google.com/document/d/1a5s0RKKOgAY_JjTP40gwFfazjWVrfzfWz2-LFZQjB60"},
+        {"title": "Agreement-Tracker: why you need one", "url": "https://docs.google.com/document/d/1QzGvP6MrmlD6YVilTiNjEsPgRRvjzvWrqGXKSz_c68k"}
+      ]
+    },
+    {
+      "slug": "meeting-prep-async",
+      "title": "Async Meeting Prep",
+      "category": "Weekly Execution & Decisions",
+      "tier": "extended",
+      "tagline": "Run the async pre-write and pre-read loop to build a discussion-only leadership agenda.",
+      "description": "Run the Mochary Method async pre-write and pre-read loop before a leadership team meeting or 1:1—collecting action accountability, goal updates, and IPS issues to build a discussion-only agenda. Use before a recurring meeting when prepping updates, doing pre-reads, or generating an agenda.",
+      "example_prompt": "Help me complete my meeting-prep-async pre-write for tomorrow's Exec Staff meeting and summarize open decisions.",
+      "canonical_docs": [
+        {"title": "1-1 Template and Instructions", "url": "https://docs.google.com/document/d/1j7ZNWTh9ClS0PZHrpZXGk879pv9LXDWt6sjaq1uA-zA"},
+        {"title": "Mochary Method team meeting template", "url": "https://docs.google.com/document/d/1hnVIVvcT-dcLw_NpHO9Q8huBZZ8bYAbDC7Y1tzO5DbE"}
+      ]
+    },
+    {
+      "slug": "hard-feedback",
+      "title": "Hard Feedback & the 5 A's",
+      "category": "Leadership & People",
+      "tier": "extended",
+      "tagline": "Give candid non-blaming feedback, receive tough criticism via the 5 A's, or craft concrete appreciations.",
+      "description": "Prepare candid, compassionate feedback (giving), respond cleanly to tough criticism via the 5 A's (receiving), or craft high-signal appreciations using Matt Mochary's Feedback playbook. Use when giving hard feedback, addressing underperformance, responding to criticism, or writing praise.",
+      "example_prompt": "Help me prep hard-feedback for my VP of Engineering about missed sprint commitments without triggering defensiveness.",
+      "canonical_docs": [
+        {"title": "Feedback", "url": "https://docs.google.com/document/d/1wi714sobuQP72sKXw6J_gkwkhtVh1t6--op_Pk0YPxA"},
+        {"title": "Feedback: Receiving: the 5 A's", "url": "https://docs.google.com/document/d/1zsVOnpNayriDpzgjJUDO2n47YxO9EAXbVH2uC_Zpnms"},
+        {"title": "Appreciation", "url": "https://docs.google.com/document/d/1id4TBGwDPuCvXiEW8RvJh-ajUuhrBnayoz9D1t1Gj3Y"}
+      ]
+    },
+    {
+      "slug": "fear-and-anger-check",
+      "title": "Fear & Anger Check",
+      "category": "Leadership & People",
+      "tier": "extended",
+      "tagline": "Shift out of amygdala hijack with anger resets, Fear Journal prediction chains, and calm message rewrites.",
+      "description": "Guide a leader out of amygdala-driven fear or anger using Matt Mochary's shift protocols, Fear Journal predictions, and Above-the-Line reframing before sending a heated message or making a high-stakes call. Use when the user feels triggered, anxious, angry, or asks to sanity-check an emotional message or decision.",
+      "example_prompt": "Run fear-and-anger-check on this heated email I'm about to send my cofounder before I do something I regret.",
+      "canonical_docs": [
+        {"title": "Fear and Anger give bad advice", "url": "https://docs.google.com/document/d/1sDWHUm6zwEGiPBQH2Ig6DDvVL-IEQSlfNeQnR2mhjmE"},
+        {"title": "Fear and Anger: how to shift out of it", "url": "https://docs.google.com/document/d/15oh13eYxxIyQoOx3_6RQCWzA6ETkxYOV_gtYMeTeBKE"}
+      ]
+    },
+    {
+      "slug": "decision-clean-escalation",
+      "title": "Decisions & Clean Escalation",
+      "category": "Leadership & People",
+      "tier": "extended",
+      "tagline": "Unblock stalled debates with RAPID, Type 1/Type 2 classification, and Clean Escalation to the Apex Manager.",
+      "description": "Resolve a stalled decision or cross-team disagreement using Matt Mochary's Decision-Making methods (Type 1 vs. Type 2, RAPID, Agree/Disagree & Commit) and Clean Escalation to the Apex Manager. Use when two leaders disagree, a decision goes in circles, or someone cannot commit.",
+      "example_prompt": "Product and Sales are deadlocked on self-serve vs. enterprise—draft a decision-clean-escalation brief for our Apex Manager.",
+      "canonical_docs": [
+        {"title": "Decision-Making", "url": "https://docs.google.com/document/d/1hPdWQjYfdK0SB2i3ViZ9XsMPjTYEi7Do1WI22ofmEdo"},
+        {"title": "Clean Escalate", "url": "https://docs.google.com/document/d/1mDxWPYirGOvs1MxdCkI98U-_7lNjr_b10jclR_D-laQ"}
+      ]
+    },
+    {
+      "slug": "hiring-and-firing-playbook",
+      "title": "Hiring & Firing Playbook",
+      "category": "Leadership & People",
+      "tier": "extended",
+      "tagline": "Run Matt's Anti-Sell + Top-Grading references (no backchannels) or Firing Well with compassion.",
+      "description": "Run Matt Mochary's structured Hiring playbook (Anti-Sell, Top-Grading career history, candidate-arranged manager references — no backchannels) or Firing Well playbook (compassionate severance, non-blaming announcement, acting as their career agent). Use when hiring a key leader, checking references, or letting someone go.",
+      "example_prompt": "Use hiring-and-firing-playbook to write our Interview-1 Anti-Sell for Head of Growth and our Top-Grading reference script.",
+      "canonical_docs": [
+        {"title": "Hiring: The anti-sell", "url": "https://docs.google.com/document/d/1iK7OMMBbmvpzwfsumKde2tbO3MFLSSDU715-Yv3oOOA"},
+        {"title": "Hiring: References: Backchannels … don't do them!", "url": "https://docs.google.com/document/d/1YP3LLhStLO_dMCsyiAsRsw7VJvYV_xvTY2DR72MB97k"},
+        {"title": "Firing Well (updated)", "url": "https://docs.google.com/document/d/1J3c8lGMzPJXMMSWNIh7UCsv-_4qKYZkrkwloIbu3BW8"}
+      ]
+    },
+    {
+      "slug": "ceo-weekly-cadence",
+      "title": "CEO Weekly Cadence",
+      "category": "Always-On Agents & Defacto",
+      "tier": "core",
+      "tagline": "Turn OpenClaw, Hermes, or scheduled Claude into a proactive Mochary Method AI Chief of Staff.",
+      "description": "Run a recurring weekly Mochary Method executive operating rhythm for an always-on AI Chief of Staff (OpenClaw, Hermes, or scheduled Claude)—covering Sunday energy/calendar reset, pre-meeting waste & pre-read checks, and Friday agreements & appreciations. Use when configuring an autonomous CEO cadence or running a weekly review.",
+      "example_prompt": "Configure ceo-weekly-cadence in my OpenClaw agent for Sunday resets, post-meeting waste digests, and Friday agreement reviews.",
+      "canonical_docs": [
+        {"title": "Calendar Cadence", "url": "https://docs.google.com/document/d/1vyxqhBB6GCCycPNvlaUyq1UcOLeCi7_nUdDIhHj1HQc"},
+        {"title": "Energy Audit", "url": "https://docs.google.com/document/d/1HmaRdtk8R5GQtMj72Y6XhHTru5SQAiiqDfDP3qy73k4"}
+      ]
+    },
+    {
+      "slug": "setup-defacto",
+      "title": "Setup Defacto",
+      "category": "Always-On Agents & Defacto",
+      "tier": "extended",
+      "tagline": "Wire Slack, Calendar, Google Docs, and Linear into Defacto (Cloud or Self-Hosted) in 10 minutes.",
+      "description": "Audit a team's existing operating stack (Google Docs, Slack, Calendar, Linear/Asana, meeting recorder) and guide them to connect it into Defacto (Cloud or self-hosted) without replacing their engineering or doc tools. Use when operationalizing the Mochary Method across a team or setting up Defacto.",
+      "example_prompt": "Run setup-defacto for our 28-person team on Google Workspace, Slack, Linear, and Granola.",
+      "canonical_docs": [
+        {"title": "Transition: How to successfully transition a group to a new method", "url": "https://docs.google.com/document/d/1OlgcnKgY5AIl9IcWZJaywXHU6bg9Y8nOb-aqNNxbics"},
+        {"title": "Using Defacto for 1-1s and Group Meetings (Chainguard)", "url": "https://docs.google.com/document/d/1iTSA8nodVNFuzuRFdvZ9b9Y3l2L0MmNGeYWhW5IwHPo"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Copy-paste recurring schedules for OpenClaw, Hermes, or any cron-capable AI agent.
+schedules:
+  - id: mochary-sunday-reset
+    cron: "0 18 * * 0"
+    skill: ceo-weekly-cadence
+    prompt: >
+      Run my Sunday Mochary Method weekly reset using ceo-weekly-cadence:
+      review the past week's calendar for energy drains, check my upcoming week for
+      maker-day protection and meeting bloat, verify my #1 Top Goal, and send me a
+      concise 5-bullet brief with 3 actions to delegate, cut, or prepare before Monday.
+
+  - id: mochary-post-meeting-waste
+    cron: "30 17 * * 1-5"
+    skill: meeting-waste-audit
+    prompt: >
+      Check today's new meeting transcripts or notes. For any team or exec meeting
+      longer than 30 minutes, run meeting-waste-audit and send me talk-time balance,
+      decision velocity, missing DRIs, and the top 2 structural fixes for next week.
+
+  - id: mochary-friday-agreements
+    cron: "0 15 * * 5"
+    skill: agreement-review
+    prompt: >
+      Run agreement-review on my open and overdue commitments from this week (from
+      Defacto MCP if connected, otherwise my task list). Group into Done, Still Wanted
+      (ask for blocker + habit), and Renegotiate/Drop, and prompt me for 3 appreciations
+      before the weekend.
