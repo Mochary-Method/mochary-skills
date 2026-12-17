@@ -37,7 +37,8 @@ Read [references/goals-and-first-2-minutes.md](references/goals-and-first-2-minu
 4. **Lock in the "First 2 Minutes"**
    - For the #1 next action, define the exact **2-minute physical step** the user can do *right now* to break inertia (e.g., open the blank doc and write the 3 headings; text the candidate to book 15 minutes).
    - Suggest a check-in time. Keep the plan in this conversation unless the user confirms a destination and the exact changes.
-   - If Defacto MCP is connected, offer to create a goal or independent actions with `create_item`, or submit a goal update with `submit_prewrite`. Show the destination and changes first and require explicit confirmation. The create tool cannot link child actions; leave that step to the user.
+   - If Defacto MCP is connected, offer to create a goal or independent actions with `create_item` after explicit confirmation. The tool cannot link child actions; leave that step to the user.
+   - Keep standalone goal updates as drafts. Only offer `submit_prewrite` if the user explicitly selects a meeting and asks to submit their pre-write. Use `get_meeting_prep` with that workspace and meeting ID to verify the goal is theirs and `on_agenda` is true. Show the meeting, audience and exact update. Explain that submitting marks their **entire pre-write complete** for that meeting. Require explicit confirmation of both the update and completion; otherwise keep the draft.
 
 ## Completion Criteria
 

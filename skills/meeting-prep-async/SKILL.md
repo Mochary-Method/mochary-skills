@@ -32,7 +32,9 @@ Read [references/async-meeting-loop.md](references/async-meeting-loop.md) before
    - **Time-Boxed Live Agenda**: Only items requiring real synchronous debate or decision, with a written **Desired Outcome** and **Meeting Owner**.
 
 4. **Confirm before writing back**
-   - If Defacto MCP is connected and write tools are enabled, show the intended audience and all proposed updates and only call `submit_prewrite`, `complete_preread`, or `add_item_comment` after explicit user confirmation.
+   - Keep drafts unless write tools are enabled and the user explicitly selects the meeting. Show the audience and exact changes before asking for approval.
+   - For `submit_prewrite`, verify against `get_meeting_prep` for that workspace and meeting ID: only the user's own actions and their own goals with `on_agenda` true. Confirm both the updates and marking their **entire pre-write complete**. Never submit a standalone goal review this way.
+   - Only call `complete_preread` when the user confirms they finished reading and want it marked complete. Get separate approval for each proposed `add_item_comment`.
 
 ## Completion Criteria
 
