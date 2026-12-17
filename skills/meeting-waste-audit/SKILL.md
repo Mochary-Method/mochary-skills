@@ -13,7 +13,7 @@ Read [references/mochary-meetings.md](references/mochary-meetings.md) for the ex
 
 1. **Ingest the meeting artifact(s)**
    - Accept pasted transcripts (Granola, Zoom, Google Meet, Fireflies, Fathom), meeting notes, or a folder of recent occurrences.
-   - If the user has Defacto MCP connected and names a meeting, pull the meeting's items and comments (`get_meeting`, `list_meeting_items`) alongside the transcript.
+   - If Defacto MCP is connected and the user requests access to an authorized meeting in private, pull the meeting's items and comments (`get_meeting`, `list_meeting_items`) alongside the transcript.
    - Confirm meeting type (Exec Staff, 1:1, Department Review, Board, or ad-hoc), duration, and participant count.
 
 2. **Measure the 5 Mochary Method waste signals**
@@ -24,15 +24,15 @@ Read [references/mochary-meetings.md](references/mochary-meetings.md) for the ex
    - **Structural gaps**: Check for a declared **Meeting Owner**, written **Desired Outcome**, time-boxed agenda, and end-of-meeting written feedback.
 
 3. **Deliver the Meeting Waste Scorecard**
-   Output a concise, candid report with:
+   Work privately when notes or quotes are confidential. In a shared channel, use only material cleared for that audience. Output a concise, candid report with:
    - **Executive Summary** (3 bullets: biggest leak, estimated reclaimable minutes per meeting, annualized exec hours saved).
    - **5-Signal Scorecard** (table with evidence quoted directly from the transcript).
    - **What Matt Would Change Before Next Week** (top 3 structural changes mapped to the 3-meeting transition ladder in [references/mochary-meetings.md](references/mochary-meetings.md)).
    - **Ready-to-Use Next Agenda**: Draft a clean, discussion-only agenda carrying forward unresolved issues (formatted as IPS) and actions with DRIs and due dates.
 
 4. **Offer the next step**
-   - If Defacto MCP is connected, offer to create the extracted actions and IPS issues in their workspace (`create_item`, only after explicit confirmation).
-   - Otherwise, offer to format the next agenda for their Google Doc or guide team-wide adoption via `setup-defacto`.
+   - If Defacto MCP is connected, show the proposed actions, IPS issues and destination before offering to create them (`create_item`, only after explicit confirmation).
+   - Otherwise, offer to format the next agenda for their Google Doc or, if `setup-defacto` is installed, offer its team setup guidance.
 
 ## Completion Criteria
 
