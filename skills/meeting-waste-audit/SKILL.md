@@ -9,6 +9,8 @@ Diagnose synchronous meeting waste against Matt Mochary's meeting rules and deli
 
 Read [references/mochary-meetings.md](references/mochary-meetings.md) for the exact Mochary Method rules and canonical doc links before scoring.
 
+**Defacto access:** Use personal MCP tools only in a verified private session with the connection owner. In shared, scheduled or uncertain contexts, use only information supplied for that audience and return a draft without calling Defacto. After an interrupted write, check the result with the user before trying again.
+
 ## Workflow
 
 1. **Ingest the meeting artifact(s)**

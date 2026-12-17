@@ -9,6 +9,8 @@ Eliminate live status updates by running Matt Mochary's asynchronous pre-write a
 
 Read [references/async-meeting-loop.md](references/async-meeting-loop.md) before starting.
 
+**Defacto access:** Use personal MCP tools only in a verified private session with the connection owner. In shared, scheduled or uncertain contexts, use only information supplied for that audience and return a draft without calling Defacto. After an interrupted write, check the result with the user before trying again.
+
 ## Workflow
 
 1. **Determine the mode and load context**

@@ -9,6 +9,8 @@ Turn a guilt-inducing list of overdue tasks into clean accountability using Matt
 
 Read [references/impeccable-agreements.md](references/impeccable-agreements.md) before starting.
 
+**Defacto access:** Use personal MCP tools only in a verified private session with the connection owner. In shared, scheduled or uncertain contexts, use only information supplied for that audience and return a draft without calling Defacto. After an interrupted write, check the result with the user before trying again.
+
 ## Workflow
 
 1. **Gather open and overdue commitments**
