@@ -10,7 +10,15 @@ Each skill lives under [`skills/<name>/`](skills/) following the [Agent Skills s
 
 ---
 
-## Quick Install
+## Install one practice without cloning
+
+Start with the [pilot download guide](INSTALL.md). It maps each agent to a ZIP and gives a sample prompt for each practice. The team pilot contains **Agreement Review, Issue / Proposed Solution, Goal to Actions, Meeting Waste Audit and Async Meeting Prep**. No personal coaching or always-on schedules are included.
+
+The packages are **drafts**. File checks do not prove an agent imports a skill, loads its references or respects workspace permissions. For build instructions and checksums see [Building the pilot](PACKAGING.md).
+
+## Quick Install from source
+
+These existing local installer choices include personal workflows. Neither is the shared team bundle.
 
 ```bash
 git clone https://github.com/Mochary-Method/mochary-skills.git ~/mochary-skills

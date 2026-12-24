@@ -9,9 +9,12 @@ Transform frustration, ambiguity, or a messy discussion into a clean Mochary Met
 
 Read [references/ips-template.md](references/ips-template.md) for Matt's exact group and 1:1 IPS structure.
 
+**Defacto access:** Use personal MCP tools only in a verified private session with the connection owner. In shared, scheduled or uncertain contexts, use only information supplied for that audience and return a draft without calling Defacto. After an interrupted write, check the result with the user before trying again.
+
 ## Workflow
 
 1. **Extract or gather the 5 IPS elements**
+   In a shared channel, use only details cleared for that audience. Ask for sensitive context in private.
    - **Proposer**: Who is bringing the issue.
    - **Decision-Maker**: Who owns the final call. Apply Matt's CEO rule: *if the proposer is the CEO and this is not a Type 1 (irreversible, company-betting) decision, assign someone else as Decision-Maker.*
    - **Issue**: Crisp, neutral statement of the problem and why a decision is needed now.
@@ -26,7 +29,7 @@ Read [references/ips-template.md](references/ips-template.md) for Matt's exact g
    - Include a crisp title, the 5 structured sections, an optional **2-minute Loom video outline** (for nuance/emotion per Matt's doc), and the async **Comments (`+1` or alternative proposed solution)** + **Decision** blocks.
 
 4. **Optionally publish to Defacto**
-   - If Defacto MCP is connected: check for duplicate open issues (`search_items` with `type: "issue"`), resolve any named assignee/decision-maker via `list_members`, show the final draft, and call `create_item` only after explicit confirmation.
+   - Keep the draft private until the user approves sharing. If Defacto MCP is connected and the user requests publication in an authorized workspace, check for duplicate open issues (`search_items` with `type: "issue"`), resolve the assignee’s user ID via `list_members` (not the membership ID), name the decision-maker in the draft without claiming to set decision rights, show the destination and final draft, and call `create_item` only after explicit confirmation.
 
 ## Completion Criteria
 

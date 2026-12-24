@@ -9,9 +9,12 @@ Turn vague ambitions into a Mochary-quality Top Goal, a candid status update, an
 
 Read [references/goals-and-first-2-minutes.md](references/goals-and-first-2-minutes.md) before coaching.
 
+**Defacto access:** Use personal MCP tools only in a verified private session with the connection owner. In shared, scheduled or uncertain contexts, use only information supplied for that audience and return a draft without calling Defacto. After an interrupted write, check the result with the user before trying again.
+
 ## Workflow
 
 1. **Sharpen the Goal against the 5 Mochary Goal Checks**
+   In a shared channel, ask only for team goals and blockers the user can share there. Keep personal coaching private.
    Test the user's draft goal (one crisp title + target date, ideally ≤30 days) against all five criteria:
    - **Outcome**: Names a result that will be true ("Launch", "Sign", "Reach", "Hire"), never an activity ("Work on", "Improve", "Explore").
    - **Binary**: On the due date anyone can answer "done or not done?" with zero debate (a number, live state, or named deliverable).
@@ -25,7 +28,7 @@ Read [references/goals-and-first-2-minutes.md](references/goals-and-first-2-minu
    - **What's going well?** (Good)
    - **What's not going well / blocking momentum?** (Not Good)
    - **What will you do to move this goal forward?**
-   - If a structural blocker requires a decision or help from others, spin out an IPS (`issue-proposed-solution`).
+   - If a structural blocker requires a decision or help from others, draft an issue, your contribution, and a proposed solution. Use `issue-proposed-solution` if installed.
 
 3. **Convert the Goal (output) into Next Actions (controllable inputs)**
    - Enforce Matt's strict **Output vs. Input** rule: goals are outcomes; every action must be an **input you 100% control** (e.g., *"Send proposal to Acme"* rather than *"Close Acme"*).
@@ -33,8 +36,9 @@ Read [references/goals-and-first-2-minutes.md](references/goals-and-first-2-minu
 
 4. **Lock in the "First 2 Minutes"**
    - For the #1 next action, define the exact **2-minute physical step** the user can do *right now* to break inertia (e.g., open the blank doc and write the 3 headings; text the candidate to book 15 minutes).
-   - Set a check-in time to verify completion.
-   - If Defacto MCP is connected, offer to save the goal, update, and child actions (`create_item` / `submit_prewrite`, only after explicit confirmation).
+   - Suggest a check-in time. Keep the plan in this conversation unless the user confirms a destination and the exact changes.
+   - If Defacto MCP is connected, offer to create a goal or independent actions with `create_item` after explicit confirmation. The tool cannot link child actions; leave that step to the user.
+   - Keep standalone goal updates as drafts. Only offer `submit_prewrite` if the user explicitly selects a meeting and asks to submit their pre-write. Use `get_meeting_prep` with that workspace and meeting ID to verify the goal is theirs and `on_agenda` is true. Show the meeting, audience and exact update. Explain that submitting marks their **entire pre-write complete** for that meeting. Require explicit confirmation of both the update and completion; otherwise keep the draft.
 
 ## Completion Criteria
 

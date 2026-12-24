@@ -1,6 +1,6 @@
 {
   "name": "mochary-skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "repository": "https://github.com/Mochary-Method/mochary-skills",
   "curriculum_mcp": "https://mcp.dfcto.com/mcp",
   "defacto_mcp": "https://app.dfcto.com/mcp",
@@ -8,6 +8,7 @@
   "skills": [
     {
       "slug": "meeting-waste-audit",
+      "distribution": "shared",
       "title": "Meeting Waste Audit",
       "category": "Audits & Diagnostics",
       "tier": "core",
@@ -21,6 +22,7 @@
     },
     {
       "slug": "energy-audit",
+      "distribution": "personal",
       "title": "Energy Audit",
       "category": "Audits & Diagnostics",
       "tier": "core",
@@ -34,6 +36,7 @@
     },
     {
       "slug": "what-would-matt-do",
+      "distribution": "personal",
       "title": "What Would Matt Do?",
       "category": "Audits & Diagnostics",
       "tier": "core",
@@ -46,6 +49,7 @@
     },
     {
       "slug": "calendar-time-audit",
+      "distribution": "personal",
       "title": "Calendar & Time Audit",
       "category": "Audits & Diagnostics",
       "tier": "extended",
@@ -59,6 +63,7 @@
     },
     {
       "slug": "issue-proposed-solution",
+      "distribution": "shared",
       "title": "Issue / Proposed Solution (IPS)",
       "category": "Weekly Execution & Decisions",
       "tier": "core",
@@ -72,6 +77,7 @@
     },
     {
       "slug": "goal-to-actions",
+      "distribution": "shared",
       "title": "Goal to Actions",
       "category": "Weekly Execution & Decisions",
       "tier": "core",
@@ -86,6 +92,7 @@
     },
     {
       "slug": "magic-questions",
+      "distribution": "personal",
       "title": "Magic Questions",
       "category": "Weekly Execution & Decisions",
       "tier": "extended",
@@ -98,6 +105,7 @@
     },
     {
       "slug": "agreement-review",
+      "distribution": "shared",
       "title": "Agreement Review",
       "category": "Weekly Execution & Decisions",
       "tier": "extended",
@@ -111,6 +119,7 @@
     },
     {
       "slug": "meeting-prep-async",
+      "distribution": "shared",
       "title": "Async Meeting Prep",
       "category": "Weekly Execution & Decisions",
       "tier": "extended",
@@ -124,6 +133,7 @@
     },
     {
       "slug": "hard-feedback",
+      "distribution": "personal",
       "title": "Hard Feedback & the 5 A's",
       "category": "Leadership & People",
       "tier": "extended",
@@ -138,6 +148,7 @@
     },
     {
       "slug": "fear-and-anger-check",
+      "distribution": "personal",
       "title": "Fear & Anger Check",
       "category": "Leadership & People",
       "tier": "extended",
@@ -151,6 +162,7 @@
     },
     {
       "slug": "decision-clean-escalation",
+      "distribution": "unbundled",
       "title": "Decisions & Clean Escalation",
       "category": "Leadership & People",
       "tier": "extended",
@@ -164,6 +176,7 @@
     },
     {
       "slug": "hiring-and-firing-playbook",
+      "distribution": "unbundled",
       "title": "Hiring & Firing Playbook",
       "category": "Leadership & People",
       "tier": "extended",
@@ -178,6 +191,7 @@
     },
     {
       "slug": "ceo-weekly-cadence",
+      "distribution": "personal",
       "title": "CEO Weekly Cadence",
       "category": "Always-On Agents & Defacto",
       "tier": "core",
@@ -191,6 +205,7 @@
     },
     {
       "slug": "setup-defacto",
+      "distribution": "unbundled",
       "title": "Setup Defacto",
       "category": "Always-On Agents & Defacto",
       "tier": "extended",
