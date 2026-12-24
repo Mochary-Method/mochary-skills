@@ -17,6 +17,6 @@ Built for proactive agents (**OpenClaw, Hermes, scheduled Claude**) and solo fou
 - **Living Curriculum:** `https://mcp.dfcto.com/mcp` (`search` + `fetch`)
 - **Team Workspace (Defacto):** `https://app.dfcto.com/mcp` (OAuth or personal `defacto_` token)
 
-## When to Graduate from Single-Player Agent to Defacto
+## From a personal brief to a team meeting
 
-A personal OpenClaw/Hermes agent transforms *one* founder's habits. When the CEO wants 5+ direct reports submitting async pre-writes in Slack, reacting `Agree & Commit` / `Disagree & Don't Commit` on IPS issues, and sharing one live Top Goal tracker, run `setup-defacto`—and keep this agent connected to Defacto's `/mcp` as your personal Chief of Staff.
+For recurring team Docs, Slack reminders and follow-through in Linear without a Defacto account, run `setup-defacto`. This personal brief does not replace the team coordinator or send another round of reminders. For an existing Defacto workspace, use its built-in `setup-workspace` MCP skill instead.

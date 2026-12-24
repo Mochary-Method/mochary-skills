@@ -14,6 +14,8 @@ git clone https://github.com/Mochary-Method/mochary-skills.git ~/mochary-skills
 ~/mochary-skills/bin/install --target hermes
 ```
 
+To run a **team** meeting using Google Workspace, Slack and Linear without a Defacto account, invoke [setup-defacto](../skills/setup-defacto/SKILL.md). Install its [coordinator](../skills/setup-defacto/references/stack-mapping.md) separately. The personal schedules below do not send team reminders.
+
 ## 2. Optional: Connect MCP servers for live grounding & team sync
 
 Add either or both MCP servers to your agent configuration:
@@ -28,6 +30,6 @@ Add either or both MCP servers to your agent configuration:
 Copy any schedules from [`cron-templates.yaml`](cron-templates.yaml) into your OpenClaw or Hermes scheduler:
 
 - **Sunday 18:00** — `ceo-weekly-cadence` (Energy Audit + Calendar Audit + Top Goal check for the week ahead)
-- **30 min before Exec Staff / 1:1s** — `meeting-prep-async` or `magic-questions`
+- **Optional, not in the cron file:** 30 min before Exec Staff / 1:1s — `meeting-prep-async` or `magic-questions`
 - **Post-meeting (daily 17:30)** — `meeting-waste-audit` on new transcripts
 - **Friday 15:00** — `agreement-review` (close out overdue actions and send 3 appreciations)
