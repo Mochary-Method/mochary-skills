@@ -33,6 +33,14 @@ For recurring Sunday Energy Audits, post-meeting waste digests, and Friday agree
 
 ---
 
+## Run a team meeting without a Defacto account
+
+Install the skills, then ask your agent:
+
+> Run setup-defacto for our weekly leadership meeting. Use our Google Calendar, Drive, Slack and Linear. Rehearse with three volunteers before contacting the rest of the team.
+
+[setup-defacto](skills/setup-defacto/SKILL.md) includes an [Apps Script coordinator](skills/setup-defacto/scripts/Coordinator.gs) for dated Docs, Slack DMs, acknowledgments and follow-ups. Installation alone schedules nothing. Follow the [setup and rehearsal instructions](skills/setup-defacto/references/stack-mapping.md) with the calendar owner and an approved Slack bot. Audio transcription, agenda generation and Linear reconciliation require the corresponding agent tools or a manual owner. Run the offline checks with `node --test test/coordinator.test.mjs` (Node 20+).
+
 ## The 15 Skills
 
 ### Audits & Diagnostics
@@ -64,7 +72,7 @@ For recurring Sunday Energy Audits, post-meeting waste digests, and Friday agree
 | Skill | Tier | What it does |
 | --- | --- | --- |
 | [`ceo-weekly-cadence`](skills/ceo-weekly-cadence/SKILL.md) | **Core** | Recurring Sunday reset, pre-meeting brief, post-meeting waste digest, and Friday closeout for OpenClaw / Hermes. |
-| [`setup-defacto`](skills/setup-defacto/SKILL.md) | Extended | Maps Slack, Calendar, Google Docs, and Linear into Defacto (Cloud or Self-Hosted) without tool sprawl. |
+| [`setup-defacto`](skills/setup-defacto/SKILL.md) | Extended | Runs recurring meetings in Google Workspace, Slack and Linear without a Defacto account. |
 
 ---
 
