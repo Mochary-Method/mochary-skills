@@ -64,11 +64,14 @@ def check_guides(root):
     for name in ("README.md", "INSTALL.md", "PACKAGING.md", "openclaw/README.md"):
         path = root / name
         for url in links(read_text(path)):
-            if urlsplit(url).scheme:
+            parsed = urlsplit(url)
+            if parsed.scheme:
                 check_url(url, name)
             else:
-                target = (path.parent / url).resolve()
-                require(url and target.is_relative_to(root) and target.exists(),
+                require(url and not parsed.netloc and not parsed.query,
+                        f"{name}: broken or unsafe link: {url}")
+                target = (path.parent / parsed.path).resolve() if parsed.path else path.resolve()
+                require(target.is_relative_to(root) and target.exists(),
                         f"{name}: broken or unsafe link: {url}")
 
 
@@ -84,11 +87,14 @@ def check_links(files, slug):
         visited.add(name)
         source = f"skills/{slug}/{name}"
         for url in links(files[name]):
-            if urlsplit(url).scheme:
+            parsed = urlsplit(url)
+            if parsed.scheme:
                 check_url(url, source)
                 external.add(url)
             else:
-                target = (Path(name).parent / url).as_posix()
+                require(not parsed.netloc and not parsed.query and parsed.path,
+                        f"{source}: broken or unsafe reference: {url}")
+                target = (Path(name).parent / parsed.path).as_posix()
                 require(target in files and target.startswith("references/"),
                         f"{source}: broken or unsafe reference: {url}")
                 pending.append(target)
