@@ -92,7 +92,9 @@ class PackageTests(unittest.TestCase):
 
     def test_rejects_missing_unlinked_or_escaping_references(self):
         original = self.skill.read_text()
-        for target in ("references/missing.md", "../energy-audit/SKILL.md", "https://example.org"):
+        self.skill.write_text(original.replace("references/" + self.ref.name, f"references/{self.ref.name}#section"))
+        load_catalog(self.root)
+        for target in ("references/missing.md", "references/missing.md#section", f"references/{self.ref.name}?q=1", "../energy-audit/SKILL.md", "https://example.org"):
             self.skill.write_text(original.replace("references/" + self.ref.name, target))
             with self.subTest(target=target), self.assertRaises(ValueError):
                 load_catalog(self.root)
