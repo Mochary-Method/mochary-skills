@@ -1,20 +1,23 @@
 # mochary-skills
 
-Open-source AI agent skills grounded in **Matt Mochary's Mochary Method** (*The Great CEO Within*).
+Open-source AI assistant skills based on the Mochary Method from **Matt Mochary**, a CEO coach and author of *The Great CEO Within*.
 
-Run executive audits, sharpen binary Top Goals, draft Issue / Proposed Solutions (IPS), prep hard feedback, or turn **OpenClaw**, **Hermes**, **Claude**, **Cursor**, or **Codex** into a Mochary-trained AI Chief of Staff—using your own transcripts, calendars, and docs with zero vendor lock-in.
+Use the skills with your own meeting transcripts, calendars and documents. There are two ways to get them:
 
-Each skill lives under [`skills/<name>/`](skills/) following the [Agent Skills specification](https://agentskills.io/specification) (`SKILL.md` + disclosed `references/`), and pairs optionally with:
-- **Mochary Curriculum MCP** (`https://mcp.dfcto.com/mcp`) for live search & full-text retrieval across Matt's living Google Docs
-- **Defacto MCP** (`https://app.dfcto.com/mcp`) to turn solo coaching habits into a team-wide weekly operating cadence
+- **Download a file.** Five team practices come as ZIP files for **Viktor, Microsoft 365 Copilot Chat, Claude, ChatGPT, Dust and Claude Code**. This is a pilot, and you don’t need Git.
+- **Install with Git.** All 15 skills work with **OpenClaw, Hermes, Claude Code, Cursor and Codex**. They include ten more practices, such as preparing for hard conversations or running a weekly review.
+
+Each skill lives in [`skills/<name>/`](skills/) and follows the [Agent Skills specification](https://agentskills.io/specification) (a `SKILL.md` file plus reference notes in `references/`). You can optionally connect them via **MCP** (a standard way for an AI assistant to reach external tools and documents):
+- **Mochary Curriculum MCP** (`https://mcp.dfcto.com/mcp`) to search and read Matt’s living Google Docs directly
+- **Defacto MCP** (`https://app.dfcto.com/mcp`) to connect with **Defacto**, an optional app where a team keeps its meetings, goals and actions
 
 ---
 
-## Install one practice without cloning
+## Try one practice without using Git
 
-Start with the [pilot download guide](INSTALL.md). It maps each agent to a ZIP and gives a sample prompt for each practice. The team pilot contains **Agreement Review, Issue / Proposed Solution, Goal to Actions, Meeting Waste Audit and Async Meeting Prep**. No personal coaching or always-on schedules are included.
+Start with the [pilot download guide](INSTALL.md). It matches each assistant to a ZIP file and gives a sample prompt for each of the five team practices: **Agreement Review, Issue and Proposed Solution (IPS), Goal to Actions, Meeting Waste Audit and Async Meeting Prep**. Personal coaching skills and always-on schedules are not included.
 
-The packages are **drafts**. File checks do not prove an agent imports a skill, loads its references or respects workspace permissions. For build instructions and checksums see [Building the pilot](PACKAGING.md).
+**These packages are pilot drafts and have not been tested in live workspaces.** Automated file checks don’t prove that an assistant imports a skill, loads its reference files or respects workspace permissions. For build instructions and checksums, see [Building the pilot](PACKAGING.md).
 
 ## Quick Install from source
 
@@ -54,7 +57,7 @@ Install the skills, then ask your agent:
 ### Audits & Diagnostics
 | Skill | Tier | What it does |
 | --- | --- | --- |
-| [`meeting-waste-audit`](skills/meeting-waste-audit/SKILL.md) | **Core** | Audits transcripts/notes for talk-time balance, status-update waste, decision velocity, and missing DRIs. |
+| [`meeting-waste-audit`](skills/meeting-waste-audit/SKILL.md) | **Core** | Reviews transcripts or notes for uneven talk time, updates that belonged in writing, unresolved debates and missing owners or due dates. |
 | [`energy-audit`](skills/energy-audit/SKILL.md) | **Core** | Binary green/red audit (no neutrals) of your past 2 weeks to hit 75–80% Zone of Genius work. |
 | [`what-would-matt-do`](skills/what-would-matt-do/SKILL.md) | **Core** | Direct CEO coaching grounded in Matt Mochary's living curriculum with exact source citations. |
 | [`calendar-time-audit`](skills/calendar-time-audit/SKILL.md) | Extended | Exposes your Perceived vs. Actual vs. Target time gap and batches meetings into Calendar Cadence. |
@@ -62,11 +65,11 @@ Install the skills, then ask your agent:
 ### Weekly Execution & Decisions
 | Skill | Tier | What it does |
 | --- | --- | --- |
-| [`issue-proposed-solution`](skills/issue-proposed-solution/SKILL.md) | **Core** | Turns messy problems or Slack rants into a crisp IPS with self-ownership, Decision-Maker, and actions. |
-| [`goal-to-actions`](skills/goal-to-actions/SKILL.md) | **Core** | Sharpens a binary Top Goal, captures a candid update, and creates controllable input actions + First 2 Minutes. |
+| [`issue-proposed-solution`](skills/issue-proposed-solution/SKILL.md) | **Core** | Turns a messy problem or debate into a short proposal with personal ownership, one decision-maker and dated actions. |
+| [`goal-to-actions`](skills/goal-to-actions/SKILL.md) | **Core** | Turns a rough objective into one clear Top Goal (your #1 outcome), a candid update, controllable next actions and a two-minute first step. |
 | [`magic-questions`](skills/magic-questions/SKILL.md) | Extended | Runs Matt's exact 7-question 1–5 pulse check to uncover blockers and next-level commitments. |
-| [`agreement-review`](skills/agreement-review/SKILL.md) | Extended | Eliminates zombie tasks with YES/NO → WHY → HABIT Impeccable Agreements triage. |
-| [`meeting-prep-async`](skills/meeting-prep-async/SKILL.md) | Extended | Runs the async pre-write and pre-read loop to build a discussion-only leadership agenda. |
+| [`agreement-review`](skills/agreement-review/SKILL.md) | Extended | Sorts overdue commitments into done, back on the calendar with a fix, or dropped after letting people know. |
+| [`meeting-prep-async`](skills/meeting-prep-async/SKILL.md) | Extended | Helps you write your update before a meeting, read everyone else's and build a discussion-only agenda. |
 
 ### Leadership & People
 | Skill | Tier | What it does |

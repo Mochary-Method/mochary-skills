@@ -1,32 +1,32 @@
-# Mochary Method: Effective & Efficient Meetings
+# Effective and efficient meetings
 
-Grounded in Matt Mochary's living curriculum:
+Based on Matt Mochary’s curriculum:
 - [Meetings: How to make them effective and efficient](https://docs.google.com/document/d/1m4tP-ZtTg2OkHgu8dih4qzNSXtp9zrwS5o_Blrs6_Sk)
 - [Meetings (Full Guide)](https://docs.google.com/document/d/1sz99Z8qgWNFULiNJhR0w5mtSxipD5XaPXt8aRTvYwDY)
 - [Meeting guidance sheet](https://docs.google.com/document/d/1TKZ1wW39_WxVTLtGUeQHwxzs22XobkQSri9Zr4b5zcg)
 - [DRIs: Directly-Responsible Individuals](https://docs.google.com/document/d/1I4jBy1XryEdknFoDCMUY93PEn0rR-oOOx6yiLSiaa38)
 - [Writing vs Talking (and Video)](https://docs.google.com/document/d/1bUiRJKbZUmiFK2aWbYQtogxqrnygwFYwkLXwtnkyjFM)
 
-If the Mochary Curriculum MCP (`https://mcp.dfcto.com/mcp`) is connected, call `search` + `fetch` for additional context when the user asks edge-case questions.
+If the Mochary Curriculum MCP (`https://mcp.dfcto.com/mcp`) is connected, you can call `search` and `fetch` for extra context on edge-case questions. Leave out people’s names and meeting details when searching.
 
-## Core Principle
+## Core principle
 
-> "Meetings are a necessary evil. Only a tiny part of meetings are essential (need to be done synchronously). The rest is evil (can be done asynchronously)."
+> "Meetings are a necessary evil. But only a tiny part of meetings are essential (ie- need to be done synchronously). The rest actually is evil (ie- can be done asynchronously)."
 
-## The 8 Ingredients of an Effective Meeting
+## The eight ingredients of an effective meeting
 
-1. **Assign a Meeting Owner** — Without one, tragedy of the commons sets in and nobody enforces prep or time-boxes.
-2. **Declare a written Desired Outcome** — At meeting end, each participant states in writing whether the outcome was achieved. Meetings without a declared purpose become arenas for people to hear themselves talk.
-3. **Move status updates & context async** — Status updates, pipeline reviews, and issue context are written in advance so everyone reads and comments before the call.
-4. **Enforce asynchronous preparation** — Use Matt's 3-meeting transition ladder:
-   - *Meeting 1 (2h):* Show your example update; 15 min silent writing together; 15 min silent reading + commenting; then discuss.
-   - *Meeting 2 (1.5h):* Pre-write due before meeting (optional 15-min pre-meeting buffer for stragglers); 15 min silent reading + commenting at start; then discuss.
-   - *Meeting 3 (≤50 min):* Pre-writes submitted 24h in advance; everyone pre-reads and pre-comments before the meeting; live time is 100% high-leverage discussion and decisions.
-5. **Time-box the synchronous agenda.**
-6. **Drive to Actions** — Every action gets **one DRI** (never two people or "the team") and a **due date**.
-7. **Track all actions in an Agreement Tracker** (e.g., Defacto or a dedicated tracker—not buried in meeting notes).
+1. **Assign a Meeting Owner.** Without one person responsible for prep and the clock, nobody enforces the rules and time slips away.
+2. **Write down a Desired Outcome.** At the end of the meeting, each person states in writing whether the outcome was achieved. Without a written goal, meetings easily drift into unfocused discussion.
+3. **Move status updates and background into writing.** Status updates, pipeline reviews and issue background go out in writing ahead of time so everyone reads and comments before the call.
+4. **Build the written prep habit over three meetings.** Use Matt’s three-meeting transition:
+   - **Meeting 1 (2 hours):** Share your own example update first, spend 15 minutes writing silently together, spend 15 minutes reading and commenting silently, then discuss.
+   - **Meeting 2 (1.5 hours):** **Pre-writes** (written updates) are due before the meeting, with an optional 15-minute buffer beforehand for anyone who forgot. Spend 15 minutes reading and commenting silently at the start, then discuss.
+   - **Meeting 3 (50 minutes or less):** Pre-writes are submitted 24 hours in advance. Everyone finishes their **pre-read** (reading and commenting) before the meeting, so live time goes entirely to real discussion and decisions.
+5. **Time-box the live agenda.** Give each discussion topic a fixed time limit.
+6. **End with clear actions.** Every action gets **one DRI** (Directly-Responsible Individual: one person, never two people or “the team”) and a **due date**.
+7. **Keep actions in an Agreement Tracker.** Track every commitment in a shared tracker (such as Defacto or a dedicated list), not buried inside meeting notes.
 8. **Collect written feedback on the meeting itself.**
 
-## Loudest Voice in the Room
+## Let the decision-maker speak last
 
-In group discussions and IPS reviews, the CEO / Decision-Maker speaks and comments **last** so early authority doesn't anchor or silence the team.
+In group discussions and Issue and Proposed Solution (IPS) reviews, the CEO or decision-maker speaks and comments **last** so their rank doesn’t anchor the room or silence other views.

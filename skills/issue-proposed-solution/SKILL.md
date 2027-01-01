@@ -1,36 +1,45 @@
 ---
 name: issue-proposed-solution
-description: Turn a messy problem, Slack rant, tension, or debate into a crisp Mochary Method Issue / Proposed Solution (IPS) with ownership, named Decision-Maker, and due-dated actions. Use when raising a problem, preparing a decision for a meeting, or untangling a debate.
+description: Draft a Mochary Method Issue and Proposed Solution (IPS) that spells out the choice, who decides and what happens next. Use it when someone wants to raise a problem, work through a debate or prepare for a decision at a meeting.
 ---
 
-# Issue / Proposed Solution (IPS)
+# Issue and Proposed Solution (IPS)
 
-Transform frustration, ambiguity, or a messy discussion into a clean Mochary Method IPS ready for async pre-read and fast decision-making.
+Write a short proposal in the voice of the person raising the issue. Give readers three answers before the meeting: What’s the problem? How did I contribute to it? What do I suggest we do?
 
-Read [references/ips-template.md](references/ips-template.md) for Matt's exact group and 1:1 IPS structure.
+## Check who can see the conversation
 
-**Defacto access:** Use personal MCP tools only in a verified private session with the connection owner. In shared, scheduled or uncertain contexts, use only information supplied for that audience and return a draft without calling Defacto. After an interrupted write, check the result with the user before trying again.
+Defacto is an optional app where a team keeps its meetings, goals and actions. If it’s connected, use it only when the user opened this one-to-one chat, nobody else can read it, and they’ve confirmed that the connected Defacto account is theirs. If any of that is unclear, ask. If it’s still unclear, or the run is scheduled, treat the chat as shared: use only what was supplied for the people who can read it, and return a draft without calling Defacto.
 
-## Workflow
+In a shared channel, include only details cleared for everyone there. Ask for sensitive details in private. Keep the draft private until the user approves sharing it.
 
-1. **Extract or gather the 5 IPS elements**
-   In a shared channel, use only details cleared for that audience. Ask for sensitive context in private.
-   - **Proposer**: Who is bringing the issue.
-   - **Decision-Maker**: Who owns the final call. Apply Matt's CEO rule: *if the proposer is the CEO and this is not a Type 1 (irreversible, company-betting) decision, assign someone else as Decision-Maker.*
-   - **Issue**: Crisp, neutral statement of the problem and why a decision is needed now.
-   - **What I did to help create this situation**: Honest personal ownership—never blame. Uncovering your own contribution removes defensiveness and reveals levers within your control.
-   - **Proposed Solution**: Concrete decision + specific actions, each with **one DRI** and a **due date**.
+## Write the proposal
 
-2. **Sharpen weak spots before drafting**
-   - If the user's "What I did to help create this" blames others ("Sales didn't follow the process"), gently challenge and reframe toward their own ownership ("I never wrote down a crisp SLA or checked compliance for 6 weeks").
-   - If the Proposed Solution is vague ("We should align better"), tighten it into an unambiguous binary choice plus due-dated input actions.
+Before drafting, read [Matt Mochary’s template](references/ips-template.md) for the group or one-on-one format. Give the proposal a short title that tells readers what they need to decide. Use what the user has told you and ask for any missing details.
 
-3. **Output the formatted IPS**
-   - Include a crisp title, the 5 structured sections, an optional **2-minute Loom video outline** (for nuance/emotion per Matt's doc), and the async **Comments (`+1` or alternative proposed solution)** + **Decision** blocks.
+1. **Proposer.** Name the person raising the issue.
+2. **Decision-maker.** Name one person who makes the final call. Follow Matt Mochary’s rule: if the CEO is the proposer, someone else must decide unless it’s a Type 1 decision — one that’s irreversible and puts the company at stake. In a one-on-one, the person raising the issue brings it to their manager for comments and then makes the decision (see the template).
+3. **Issue.** State what’s happening and why a decision is needed now. Stick to the facts.
+4. **What I did to help create this situation.** Describe what the proposer did or left undone. If they say, “Sales didn’t follow the process,” gently bring the question back to them: “What did you do to explain the process or check how it was going?” Write their answer in the first person, without blaming anyone.
+5. **Proposed solution.** Recommend a specific change the decision-maker can say yes or no to. If the user says, “We should work together better,” ask, “What would you like us to do differently?” List the actions to take if the proposal is approved. Give each action one owner and a due date.
 
-4. **Optionally publish to Defacto**
-   - Keep the draft private until the user approves sharing. If Defacto MCP is connected and the user requests publication in an authorized workspace, check for duplicate open issues (`search_items` with `type: "issue"`), resolve the assignee’s user ID via `list_members` (not the membership ID), name the decision-maker in the draft without claiming to set decision rights, show the destination and final draft, and call `create_item` only after explicit confirmation.
+## Leave room for a response
 
-## Completion Criteria
+If tone or nuance matters, offer an outline for a **two- to three-minute video (for example, with Loom)** walking through the proposal. Finish the draft with these two sections:
 
-The finished IPS names a single Decision-Maker, includes honest non-blaming self-ownership, proposes a concrete solution with DRIs and due dates, and has zero passive complaints masquerading as solutions.
+- **Comments.** In a group proposal, ask readers to write `+1` if they agree or propose another solution if they disagree, and ask the decision-maker to let others comment first so they can form their own views. In a one-on-one, leave space for the manager’s comments.
+- **Decision.** Leave space for the decision-maker (or the proposer, in a one-on-one) to thank those who commented, ask questions and record the decision. If they need more information, ask them to list what’s missing, who will gather it and the deadline. Ask them to set a date for the decision.
+
+## When the draft is ready
+
+The draft is finished when it names the proposer and one decision-maker, explains the problem and the proposer’s part in it without blame, and offers a clear choice. Every action must have one owner and a due date. If you don’t know something, leave a clear blank and ask; don’t guess. Keep the proposal to one page and your questions to the few that matter most. Return the draft. Publishing is optional.
+
+## If the user asks to publish in Defacto
+
+First check that the session meets the privacy rules above. Proceed only if Defacto is connected and the user has asked you to create the issue in a workspace they’re authorized to use.
+
+1. Check for an open issue about the same problem with `search_items` using `type: "issue"`. If one already exists, show it and ask what to do.
+2. Ask who Defacto should assign the issue to (the assignee), defaulting to the user. Use `list_members` to find the assignee’s **user ID**, not their membership ID.
+3. Name the decision-maker in the draft. Naming a decision-maker changes no permissions in Defacto.
+4. Show the user the final draft and where it will go. Call `create_item` only after the user explicitly confirms both.
+5. If the process is interrupted, check with the user whether the issue was created before trying again.

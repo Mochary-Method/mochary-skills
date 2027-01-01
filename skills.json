@@ -1,6 +1,6 @@
 {
   "name": "mochary-skills",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "repository": "https://github.com/Mochary-Method/mochary-skills",
   "curriculum_mcp": "https://mcp.dfcto.com/mcp",
   "defacto_mcp": "https://app.dfcto.com/mcp",
@@ -12,9 +12,9 @@
       "title": "Meeting Waste Audit",
       "category": "Audits & Diagnostics",
       "tier": "core",
-      "tagline": "Grade any meeting transcript for talk-time balance, status-update waste, decision velocity, and missing DRIs.",
-      "description": "Audit meeting transcripts or notes against the Mochary Method for talk-time balance, status-update waste, decision velocity, and missing DRIs. Use when the user shares a transcript or notes, says meetings feel long or unfocused, or wants to optimize an exec or team meeting.",
-      "example_prompt": "Audit this Granola transcript from Monday's Exec Staff meeting with meeting-waste-audit and draft next week's discussion-only agenda.",
+      "tagline": "Spot uneven talk time, status updates that belonged in writing, unresolved debates and missing owners in any meeting transcript.",
+      "description": "Review a meeting transcript or notes to spot uneven talk time, status updates that belonged in writing, unresolved debates and actions missing an owner or due date, using checks based on the Mochary Method. Use it when someone shares a transcript or notes, says meetings feel long or unfocused, or wants to improve an executive or team meeting.",
+      "example_prompt": "Here's the transcript from Monday's leadership meeting. Show me where we wasted time and draft next week's agenda.",
       "canonical_docs": [
         {"title": "Meetings: How to make them effective and efficient", "url": "https://docs.google.com/document/d/1m4tP-ZtTg2OkHgu8dih4qzNSXtp9zrwS5o_Blrs6_Sk"},
         {"title": "DRIs: Directly-Responsible Individuals", "url": "https://docs.google.com/document/d/1I4jBy1XryEdknFoDCMUY93PEn0rR-oOOx6yiLSiaa38"}
@@ -67,9 +67,9 @@
       "title": "Issue / Proposed Solution (IPS)",
       "category": "Weekly Execution & Decisions",
       "tier": "core",
-      "tagline": "Convert any messy blocker or Slack rant into a crisp IPS with self-ownership, Decision-Maker, and actions.",
-      "description": "Turn a messy problem, Slack rant, tension, or debate into a crisp Mochary Method Issue / Proposed Solution (IPS) with ownership, named Decision-Maker, and due-dated actions. Use when raising a problem, preparing a decision for a meeting, or untangling a debate.",
-      "example_prompt": "Turn this messy Slack thread about enterprise pricing into a clean Mochary Method IPS for Thursday's exec meeting.",
+      "tagline": "Turn a messy problem or debate into a short proposal with personal ownership, one decision-maker and dated actions.",
+      "description": "Draft a Mochary Method Issue and Proposed Solution (IPS) that spells out the choice, who decides and what happens next. Use it when someone wants to raise a problem, work through a debate or prepare for a decision at a meeting.",
+      "example_prompt": "We keep debating whether our free trial is too short. Help me write up the problem, my part in it and a clear change to decide on.",
       "canonical_docs": [
         {"title": "Issue / Proposed Solution template (group)", "url": "https://docs.google.com/document/d/1jOoTu44L22LG-_DfnTNdscBg2EJ_dSZgTujc5utK4yc"},
         {"title": "Issue Identification", "url": "https://docs.google.com/document/d/1yfnZqztmnHatFavMqMJ40_tAN7YUcfnQgo4HrcU7SBQ"}
@@ -81,9 +81,9 @@
       "title": "Goal to Actions",
       "category": "Weekly Execution & Decisions",
       "tier": "core",
-      "tagline": "Sharpen a binary Top Goal, write a candid update, and break it into controllable input actions + First 2 Minutes.",
-      "description": "Sharpen a fuzzy objective into a binary, outcome-based Mochary Top Goal, capture a candid goal update, and break it into controllable input actions plus a \"first 2 minutes\" starter step. Use when setting a goal, reviewing an at-risk goal, or turning a goal into actions.",
-      "example_prompt": "Use goal-to-actions to sharpen my Q3 enterprise revenue goal and map out this week's controllable input actions and first 2 minutes.",
+      "tagline": "Turn a rough objective into a clear Top Goal, a candid update, controllable next actions and a two-minute first step.",
+      "description": "Turn a fuzzy objective into a clear Top Goal, write a candid update, and break it into actions you control plus a two-minute first step, using checks based on the Mochary Method. Use it when setting a goal, reviewing a goal that is at risk or turning a goal into next actions.",
+      "example_prompt": "We want to improve onboarding this month. Help me turn that into a clear goal, this week's actions and the first two minutes.",
       "canonical_docs": [
         {"title": "Goals: how to create and review", "url": "https://docs.google.com/document/d/1S5ak38pEg7fZE5H2INOzUHHZJTW9QAB8aobQJW5Uyek"},
         {"title": "Top Goal (CEO)", "url": "https://docs.google.com/document/d/1rWlx4P0Kpp4E8nFajcwDa4or_1EINv_ITTM-Ruo5XvQ"},
@@ -109,9 +109,9 @@
       "title": "Agreement Review",
       "category": "Weekly Execution & Decisions",
       "tier": "extended",
-      "tagline": "Eliminate zombie tasks with YES/NO → WHY → HABIT Impeccable Agreements triage.",
-      "description": "Audit open or overdue commitments using Matt Mochary's Impeccable Agreements review (Done, Still Wanted with WHY and HABIT, or Renegotiated/Dropped) to eliminate zombie tasks. Use when reviewing overdue actions, clearing a stale task list, or running a weekly accountability check-in.",
-      "example_prompt": "Run agreement-review on my overdue Defacto actions so we clear every zombie commitment before Friday.",
+      "tagline": "Sort overdue commitments into done, back on the calendar with a fix, or dropped after letting people know.",
+      "description": "Review open or overdue commitments using Matt Mochary's Impeccable Agreements check so every item is marked done, recommitted with a clear reason and new habit, or renegotiated and dropped. Use it when reviewing overdue actions, clearing a stale task list, recommitting after a missed deadline or running a weekly accountability check-in.",
+      "example_prompt": "Here's my list of overdue commitments. Help me sort what's done, what to recommit to with a new habit and what to drop.",
       "canonical_docs": [
         {"title": "Actions: how to review", "url": "https://docs.google.com/document/d/1a5s0RKKOgAY_JjTP40gwFfazjWVrfzfWz2-LFZQjB60"},
         {"title": "Agreement-Tracker: why you need one", "url": "https://docs.google.com/document/d/1QzGvP6MrmlD6YVilTiNjEsPgRRvjzvWrqGXKSz_c68k"}
@@ -123,9 +123,9 @@
       "title": "Async Meeting Prep",
       "category": "Weekly Execution & Decisions",
       "tier": "extended",
-      "tagline": "Run the async pre-write and pre-read loop to build a discussion-only leadership agenda.",
-      "description": "Run the Mochary Method async pre-write and pre-read loop before a leadership team meeting or 1:1—collecting action accountability, goal updates, and IPS issues to build a discussion-only agenda. Use before a recurring meeting when prepping updates, doing pre-reads, or generating an agenda.",
-      "example_prompt": "Help me complete my meeting-prep-async pre-write for tomorrow's Exec Staff meeting and summarize open decisions.",
+      "tagline": "Write your update before a meeting, read everyone else's and build a discussion-only agenda.",
+      "description": "Prepare for a recurring team meeting or one-on-one in writing. Write your update, read everyone else's updates and prepare comments, or build a discussion-only agenda using the Mochary Method. Use it before a meeting when writing updates, doing a pre-read or drafting an agenda.",
+      "example_prompt": "Help me write my update for tomorrow's leadership meeting and pull the open decisions into a short agenda.",
       "canonical_docs": [
         {"title": "1-1 Template and Instructions", "url": "https://docs.google.com/document/d/1j7ZNWTh9ClS0PZHrpZXGk879pv9LXDWt6sjaq1uA-zA"},
         {"title": "Mochary Method team meeting template", "url": "https://docs.google.com/document/d/1hnVIVvcT-dcLw_NpHO9Q8huBZZ8bYAbDC7Y1tzO5DbE"}

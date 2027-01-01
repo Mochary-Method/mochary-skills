@@ -1,45 +1,50 @@
 ---
 name: goal-to-actions
-description: Sharpen a fuzzy objective into a binary, outcome-based Mochary Top Goal, capture a candid goal update, and break it into controllable input actions plus a "first 2 minutes" starter step. Use when setting a goal, reviewing an at-risk goal, or turning a goal into actions.
+description: Turn a fuzzy objective into a clear Top Goal, write a candid update, and break it into actions you control plus a two-minute first step, using checks based on the Mochary Method. Use it when setting a goal, reviewing a goal that is at risk or turning a goal into next actions.
 ---
 
-# Goal to Actions (Mochary Method)
+# Goal to Actions
 
-Turn vague ambitions into a Mochary-quality Top Goal, a candid status update, and controllable next input actions—mirroring Defacto's Goal Coach and Getting Started workflow.
+Help the user set a **Top Goal** (their single most important outcome right now), write a candid update for an active goal, or break a goal into actions they control. Read [Matt Mochary’s goal guide](references/goals-and-first-2-minutes.md) before coaching.
 
-Read [references/goals-and-first-2-minutes.md](references/goals-and-first-2-minutes.md) before coaching.
+## Check who can see the conversation
 
-**Defacto access:** Use personal MCP tools only in a verified private session with the connection owner. In shared, scheduled or uncertain contexts, use only information supplied for that audience and return a draft without calling Defacto. After an interrupted write, check the result with the user before trying again.
+Defacto is an optional app where a team keeps its meetings, goals and actions. If it’s connected, use it only if the user opened this one-to-one chat, nobody else can read it, and they confirm the connected account is theirs. If any of that is unclear, ask. If it’s still unclear, or the run is scheduled, treat the chat as shared: use only what was supplied for the people who can read it, and return a draft without calling Defacto.
 
-## Workflow
+In a shared channel, ask only for team goals and blockers cleared for that audience. Keep personal coaching private.
 
-1. **Sharpen the Goal against the 5 Mochary Goal Checks**
-   In a shared channel, ask only for team goals and blockers the user can share there. Keep personal coaching private.
-   Test the user's draft goal (one crisp title + target date, ideally ≤30 days) against all five criteria:
-   - **Outcome**: Names a result that will be true ("Launch", "Sign", "Reach", "Hire"), never an activity ("Work on", "Improve", "Explore").
-   - **Binary**: On the due date anyone can answer "done or not done?" with zero debate (a number, live state, or named deliverable).
-   - **One goal**: A single finish line, not two goals glued with "and."
-   - **Stretch**: Ambitious enough to matter, realistic enough to commit to.
-   - **Concise**: Short enough to say out loud (≤80 characters), zero explanation inside the title.
-   - Coach briefly until all 5 checks pass. Recommend tracking **1 Top Goal** (max 3 work + 1 personal).
+## Shape a new goal
 
-2. **Capture a candid Goal Update (when reviewing an active goal)**
-   Ask for status (`on_track`, `at_risk`, `off_track`) plus the 3 Mochary update prompts:
-   - **What's going well?** (Good)
-   - **What's not going well / blocking momentum?** (Not Good)
-   - **What will you do to move this goal forward?**
-   - If a structural blocker requires a decision or help from others, draft an issue, your contribution, and a proposed solution. Use `issue-proposed-solution` if installed.
+Ask for the draft goal and a target date, ideally **30 days or less**. Test the goal against the five checks this skill uses, based on Matt Mochary’s method:
 
-3. **Convert the Goal (output) into Next Actions (controllable inputs)**
-   - Enforce Matt's strict **Output vs. Input** rule: goals are outcomes; every action must be an **input you 100% control** (e.g., *"Send proposal to Acme"* rather than *"Close Acme"*).
-   - Limit to the **1–3 highest-leverage actions** for the next cycle, each with a single **DRI** and **due date**.
+1. **Outcome, not activity.** Write a result that will be true (“Launch”, “Sign”, “Reach”, “Hire”), not ongoing effort (“Work on”, “Improve”, “Explore”). If the draft describes effort, ask, “What will be true when this succeeds?”
+2. **Clear yes or no.** Make sure anyone can verify on the target date whether the goal is done, using a number, a live state or a named deliverable.
+3. **One goal.** Keep it to a single finish line rather than two goals joined with “and”. If there are two, ask, “If you could only finish one this month, which matters most?”
+4. **Stretch.** Check that the goal is ambitious enough to matter and realistic enough to commit to. Let the user judge whether it stretches them.
+5. **Short.** Keep the title to **80 characters or fewer**, with no explanation packed into it.
 
-4. **Lock in the "First 2 Minutes"**
-   - For the #1 next action, define the exact **2-minute physical step** the user can do *right now* to break inertia (e.g., open the blank doc and write the 3 headings; text the candidate to book 15 minutes).
-   - Suggest a check-in time. Keep the plan in this conversation unless the user confirms a destination and the exact changes.
-   - If Defacto MCP is connected, offer to create a goal or independent actions with `create_item` after explicit confirmation. The tool cannot link child actions; leave that step to the user.
-   - Keep standalone goal updates as drafts. Only offer `submit_prewrite` if the user explicitly selects a meeting and asks to submit their pre-write. Use `get_meeting_prep` with that workspace and meeting ID to verify the goal is theirs and `on_agenda` is true. Show the meeting, audience and exact update. Explain that submitting marks their **entire pre-write complete** for that meeting. Require explicit confirmation of both the update and completion; otherwise keep the draft.
+If a check fails and the user likes their wording, say which check fails and let them decide. Aim for **one** Top Goal; the most to track is **three work goals and one personal goal**.
 
-## Completion Criteria
+## Write an update for an active goal
 
-The goal passes all 5 Mochary checks, every resulting action is a 100%-controllable input with a single DRI and due date, and the #1 action has a concrete 2-minute starter step.
+Ask whether the goal is **on track**, **at risk** or **off track**, then walk through Matt’s three weekly questions: What’s going well (Good)? What’s not going well or blocking progress (Not Good)? What will you do next to move it forward?
+
+If a blocker needs a decision or help from others, draft the problem, the user’s part in it and a proposed solution, or use `issue-proposed-solution` if it’s installed.
+
+## Break a goal into actions and the first two minutes
+
+A goal is an outcome, so make sure every action is **100% in one owner’s control** (“Send the proposal to Acme”, not “Close Acme”). Pick the **1 to 3** actions that will move the goal most this cycle, and give each one owner and a due date. If the user hasn’t named them, ask, and mark anything you suggest as a suggestion.
+
+For the #1 action, define one physical step the user can finish in **two minutes right now**, such as opening a blank doc and writing three headings or texting a candidate to book 15 minutes. Suggest a time to check back in.
+
+## When the work is ready
+
+Finish what the user asked for: a new goal, an update, or actions. An update alone is done once written. A new goal alone is done once it has been checked. An action plan is done when every action is controllable with one owner and a due date, and the #1 action has a two-minute first step. Return a draft, and keep it in this chat unless the user confirms the exact content and destination.
+
+## If the user asks to save or submit in Defacto
+
+Proceed only under the privacy rules above, when Defacto is connected and the user asks to act in an authorized workspace.
+
+- **Save a goal or actions.** Before creating a goal, check for an existing one with `search_items`. Show the user the exact draft and where it will go, and call `create_item` only after the user explicitly confirms both. Remember that `create_item` can’t link child actions to a goal; leave that step to the user.
+- **Submit a pre-write.** Keep standalone updates as drafts. Offer `submit_prewrite` only when the user chose a specific meeting and asked to submit their pre-write (the written update sent before a meeting). Call `get_meeting_prep` for that workspace and meeting ID to verify that each goal is theirs with `on_agenda` set to `true` and that any actions are theirs, and map status to `on_track`, `at_risk` or `off_track`. Show the meeting, audience and exact text, explain that submitting marks their **entire pre-write complete**, and confirm both the update and completion before calling `submit_prewrite`.
+- **If a write is interrupted.** Check the result with the user before trying again.
