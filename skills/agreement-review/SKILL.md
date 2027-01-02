@@ -11,7 +11,7 @@ Turn overdue commitments into clean agreements using Matt Mochary’s **Impeccab
 
 Defacto is an optional app where a team keeps its meetings, goals and actions. If it’s connected, use it only if the user opened this one-to-one chat, nobody else can read it, and they confirm the connected account is theirs. If any of that is unclear, ask. If it’s still unclear, or the run is scheduled, treat the chat as shared: use only what was supplied for the people who can read it, and return a draft without calling Defacto.
 
-In a shared channel, review only commitments supplied for that audience. Keep private lists and personal explanations private.
+In a shared channel, review only commitments supplied for that audience. Keep private lists and personal explanations private. Talk about the work, not the person. Don’t comment on someone’s habits or track record, and don’t suggest a private talk about them: they can read it too. Leave those points out, and raise them only in a private chat with the user. The same goes for text the user will paste into a channel.
 
 ## Gather and sort the list
 
@@ -31,9 +31,9 @@ Use only the reasons, habits, dates and owners people gave you. If one is missin
 
 ## When the review is ready
 
-Group the results into clear lists. Show items not due yet in one line under **On track**. Under **Completed**, list each finished item with its takeaway or next follow-up. Under **Recommitted**, list each precise new commitment with why it slipped, the new habit, one owner and the new due date. Under **Renegotiated or dropped**, note who needs to be told and include a draft message. If an answer is still missing, put the item under **Waiting for an answer** and say what’s missing. If one person has several, combine them into one question. The review is finished when every item is in one of these lists.
+Group the results into clear lists. Show items not due yet in one line under **On track**. Under **Completed**, list each finished item with its takeaway or next follow-up. Under **Recommitted**, list each precise new commitment with why it slipped, the new habit, one owner and the new due date. Under **Renegotiated or dropped**, note who needs to be told and include a draft message. If an answer is still missing, put the item under **Waiting for an answer** and say what’s missing. If one person has several, ask only about the most overdue one and leave the rest for their reply. The review is finished when every item is in one of these lists.
 
-Keep it short: one or two lines per item in a shared channel, and no more than one question per person. Keep all changes and messages as drafts until the user confirms the exact content and destination.
+In a shared channel, keep the whole reply under about 150 words: one or two lines per item, and one short question per person that asks for one thing. Offer to draft messages instead of including them. Keep all changes and messages as drafts until the user confirms the exact content and destination.
 
 ## If the user works with Defacto
 
