@@ -23,7 +23,7 @@ Review the notes against the five checks this skill uses, based on Matt Mochary�
 
 1. **Talk-time balance.** Estimate each speaker’s share of lines or words. Flag the meeting if the CEO or host speaks more than 35% of the time in a group meeting, or if more than 2 attendees say almost nothing.
 2. **Updates that belonged in writing.** Estimate how many minutes went to reciting status updates, reading slides or documents aloud, or sharing background meant for written pre-writes and pre-reads.
-3. **Issues vs. decisions.** Count how many issues came up, how many ended in a clear decision with one named decision-maker and how many went in circles without a call.
+3. **Decision velocity.** This is how many of the issues raised end in a decision. Count how many issues came up, how many ended in a clear decision with one named decision-maker and how many went in circles without a call. In the report, explain the term the first time you use it.
 4. **Actions with one owner and due date.** Compare commitments made against actions that name both one owner (never two people or “the team”) and a due date. Mark any missing owner or due date as `MISSING`.
 5. **Meeting structure.** Check whether the meeting had one Meeting Owner, a written Desired Outcome, a time-boxed agenda and written feedback at the end.
 
